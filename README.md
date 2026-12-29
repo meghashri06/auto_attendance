@@ -1,29 +1,38 @@
-# 📷 Auto Attendance: Face Recognition Attendance
+<div align="center">
+
+![Auto Attendance](readme-assets/banner.svg)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+
+</div>
 
 A camera in the classroom recognises students' faces and **marks them Present automatically**, with no roll call.
 
-## The problem
+## ❓ The problem
 Manual roll call uses up class time and allows proxy attendance.
 
-## How it works
+## ⚙️ How it works
 1. Keep one photo of each student in a `known_faces` folder, named after the student.
 2. Run the program during a class period.
 3. The camera scans for **30 seconds** and recognises the faces it sees.
 4. Each recognised student is marked **Present** in that day's Excel sheet.
 5. A report of **present and absent** students is emailed for that period.
 
-`Camera → Face recognition → Excel sheet → Email report`
+```mermaid
+flowchart LR
+A([📷 Camera]) --> B[🧠 Face recognition] --> C[📊 Excel sheet] --> D([📧 Email report])
+```
 
-## Features
+## ⭐ Features
 - Knows the current period from the timetable (8 periods)
 - Marks each student once per scan
 - One Excel file per day with name, period, date and time
 - Present and absent list sent by email
 
-## Built with
+## 🧰 Built with
 Python, OpenCV, face_recognition, openpyxl, smtplib
 
-## Run it
+## ▶️ Run it
 ```bash
 pip install opencv-python face_recognition openpyxl numpy
 python auto_attendance.py
