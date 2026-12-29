@@ -8,6 +8,12 @@
 
 A camera in the classroom recognises students' faces and **marks them Present automatically**, with no roll call.
 
+## 📸 Sample output
+
+**What a scan produces**
+
+![What a scan produces](readme-assets/attendance-sample.jpg)
+
 ## ❓ The problem
 Manual roll call uses up class time and allows proxy attendance.
 
